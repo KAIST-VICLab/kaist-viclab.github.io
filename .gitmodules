@@ -56,3 +56,6 @@
 [submodule "taco-zero-site"]
 	path = taco-zero-site
 	url = https://github.com/sateodoro/taco-zero-site.git
+[submodule "SPACE-SET_site"]
+	path = SPACE-SET_site
+	url = https://github.com/KAIST-VICLab/SPACE-SET_site.git
