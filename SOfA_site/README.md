@@ -1,10 +1,11 @@
 # SOfA project page
 
 Source of the project page for **One for All: Generalist Foundation Model for Cross-Sensor Skeleton Representation Learning**
-(SOfA, Skeleton One for All; Jeonghyeok Do, Yun Chen, Munchurl Kim; KAIST; arXiv preprint, 2026).
+(SOfA, Skeleton One for All; Jeonghyeok Do\*, Yun Chen\*, Munchurl Kim; KAIST; ICLR 2027; \*equal contribution).
 
 - Live page: https://kaist-viclab.github.io/SOfA_site/
-- Paper: https://arxiv.org/abs/2609.07078
+- Paper: https://openreview.net/forum?id=ZWMESywrna (ICLR 2027, OpenReview)
+- arXiv: https://arxiv.org/abs/2609.07078
 - Code repository: https://github.com/KAIST-VICLab/SOfA
 
 The page is plain HTML, CSS and JavaScript with no build step and no dependencies other than Google Fonts.
@@ -31,7 +32,7 @@ static/css/style.css      SOfA brand colours (top of the file) and the figure st
 static/js/main.js         paper-figure carousel (thumbnail strip with previous / next), strip edge fades, thumbnail loading
 static/images/            figures (web sizes + *_full.jpg for the lightbox, *_thumb.jpg for the strip), og.jpg (social preview)
                           and the logo files
-static/paper/SOfA.pdf     the paper
+static/paper/SOfA.pdf     the arXiv version of the paper; the Paper links now open OpenReview
 ```
 
 ## Logo
@@ -44,5 +45,5 @@ green `#349028`).
 
 ## Links
 
-The Paper button opens `static/paper/SOfA.pdf`; the arXiv button, the footer's arXiv link and the BibTeX entry use
-arXiv:2609.07078; the Code button links to https://github.com/KAIST-VICLab/SOfA.
+The Paper button, the navigation bar's Paper link and the footer's Paper link open the OpenReview page (ICLR 2027);
+the arXiv button and the footer's arXiv link use arXiv:2609.07078; the Code button links to https://github.com/KAIST-VICLab/SOfA.
