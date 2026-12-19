@@ -59,6 +59,6 @@
 [submodule "SPACE-SET_site"]
 	path = SPACE-SET_site
 	url = https://github.com/KAIST-VICLab/SPACE-SET_site.git
-[submodule "SyncTAP_site"]
-	path = SyncTAP_site
-	url = https://github.com/semyeong-yu/SyncTAP_site.git
+[submodule "synctap-site"]
+	path = synctap-site
+	url = https://github.com/semyeong-yu/synctap-site.git
